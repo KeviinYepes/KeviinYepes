@@ -1,9 +1,13 @@
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KeviinYepes&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 <h1 align="center">Hi, I'm Kevin Yepes 👋</h1>
-<h3 align="center">Backend Developer · Process Automation · API Integration</h3>
+
+<h3 align="center">
+  Software Developer | Backend Engineering · Cloud & DevOps · Application Security
+</h3>
 
 <p align="center">
   <a href="https://keviinyepes.vercel.app">
@@ -17,132 +21,215 @@
   </a>
 </p>
 
-## About me
+## 👨‍💻 About me
 
-Software Development Analyst and Backend Developer focused on building reliable APIs, business integrations and automation solutions.
+I'm a Software Developer from Colombia with over three years of professional experience in software development, backend engineering, business process automation and enterprise system integration.
 
-I enjoy turning repetitive processes into maintainable systems that save time, reduce errors and create measurable operational impact.
+My main focus is building secure, reliable and maintainable applications that solve real business problems.
 
-- 💼 **Currently:** Junior Backend Developer at **Rootstack**
-- ⚙️ **Focus:** Python, Django, REST APIs, integrations, automation and backend systems
-- 📉 **Impact:** Reduced manual operational workload by up to **70%** through automation
-- 🐳 **Infrastructure:** Docker, Linux, SSH, deployments, logs and troubleshooting
-- 🌱 **Learning:** Microservices architecture, MongoDB and scalable backend design
+Throughout my career, I have worked across healthcare, artificial intelligence and insurance technology projects, contributing to backend services, API integrations, microservices, application security and containerized infrastructure.
 
-## Tech stack
+- 💼 Currently working as a **Junior Backend Developer at Rootstack**.
+- ⚙️ Focused on **Backend Engineering, REST APIs and Microservices**.
+- 🔐 Experience in vulnerability remediation and application security.
+- 🐳 Working with containerization, infrastructure and deployment workflows.
+- 📊 Reduced manual operational workload by up to **70%** through automation.
+- 🏆 Recognized as a **Team Player at Rootstack**.
+- 🌱 Continuously learning about distributed systems, software architecture and cloud infrastructure.
+- 📍 Based in Cali, Colombia.
 
-### Backend and automation
+## 🛠️ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-</p>
-
-### Data, cloud and infrastructure
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" />
 </p>
 
-### Frontend, workflow and collaboration
+### Backend Engineering
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" />
-  <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square" />
 </p>
 
-### Business automation
+### Databases & Data Engineering
 
 <p>
-  <img src="https://img.shields.io/badge/Zoho%20Creator-C8202F?style=flat-square&logo=zoho&logoColor=white" alt="Zoho Creator" />
-  <img src="https://img.shields.io/badge/Deluge-C8202F?style=flat-square&logo=zoho&logoColor=white" alt="Deluge" />
-  <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/RPA-5C2D91?style=flat-square&logo=probot&logoColor=white" alt="RPA" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/ETL-475569?style=flat-square" />
 </p>
 
-## Technical capabilities
+### Cloud & Infrastructure
 
-- **Backend development:** Python, Django, Django REST Framework, Flask, Celery, NestJS, Prisma ORM and object-oriented programming.
-- **APIs and integrations:** REST API design and integration, HTTP methods, JSON, Swagger/OpenAPI documentation, Postman, Thunder Client, Requests and third-party service integrations.
-- **Automation and web scraping:** Selenium, RPA, browser automation, data extraction, automated file processing and operational workflow automation.
-- **Google Apps Script:** Google Sheets workflow automation, data processing, custom functions, triggers, automated reports, notifications and external API integrations.
-- **Data and reporting:** Pandas, MySQL, query optimization, ETL-style processes, data cleaning, automated reports and MongoDB fundamentals.
-- **Infrastructure:** Docker, Linux, SSH, virtual machines, deployments, logs, permissions, filesystem management and service troubleshooting.
-- **Frontend:** HTML5, JavaScript, React, Next.js, Tailwind CSS, Bootstrap and Atomic Design principles.
-- **Low-code and business solutions:** Zoho Creator, Deluge, custom business workflows and API-connected applications.
-- **Development workflow:** Git, GitHub, GitLab, Bitbucket, Jira, branching, pull requests, code reviews and agile collaboration.
-- **Cloud and tools:** Amazon Web Services, Microsoft Azure, Google Search Console, Tkinter and Windows Console.
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portainer-13BEF9?style=flat-square&logo=portainer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20IIS-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/SSH-181717?style=flat-square&logo=gnubash&logoColor=white" />
+</p>
 
-**Professional strengths:** Responsibility and commitment · Continuous learning · Logical and analytical thinking · Teamwork and collaboration · Quality-oriented mindset
+### Application Security
 
-**Languages:** Spanish · English
+<p>
+  <img src="https://img.shields.io/badge/Checkmarx-54B848?style=flat-square" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenID%20Connect-F78C40?style=flat-square&logo=openid&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/SAST-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/SCA-334155?style=flat-square" />
+</p>
 
-## Experience
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Atomic%20Design-475569?style=flat-square" />
+</p>
+
+### Business Automation & Low-Code
+
+<p>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zoho%20Creator-C8202F?style=flat-square&logo=zoho&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deluge-C8202F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" />
+  <img src="https://img.shields.io/badge/RPA-5C2D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/AutoHotkey-334455?style=flat-square&logo=autohotkey&logoColor=white" />
+</p>
+
+### Development Tools & Collaboration
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+</p>
+
+## 🧠 Technical Capabilities
+
+| Area | Capabilities |
+|---|---|
+| Backend Engineering | REST APIs, business logic, OOP and microservices |
+| System Integration | Third-party APIs, service communication and external integrations |
+| Distributed Processing | Background tasks, Celery, Redis, scheduling and asynchronous workflows |
+| Application Security | Vulnerability remediation, dependency upgrades, authentication and authorization |
+| DevOps & Infrastructure | Containerization, monitoring, deployments, CI/CD and troubleshooting |
+| Data Engineering | ETL processes, relational databases, data transformation and reporting |
+| Software Modernization | Framework migrations, dependency management and legacy application maintenance |
+| Business Automation | RPA, web scraping, low-code development and workflow optimization |
+| Frontend Development | Responsive interfaces, reusable components and API integration |
+| Software Quality | Testing, debugging, code reviews and technical documentation |
+
+## 💼 Professional Experience
 
 ### Rootstack — Junior Backend Developer
 
 `2026 – Present`
 
-- Develop and maintain backend features with Python, Django and REST APIs.
-- Work with asynchronous processes, integrations, Docker-based environments and cloud services.
-- Collaborate through Jira, GitHub and Bitbucket in agile development workflows.
-- Contribute to frontend integrations using React, Next.js and Tailwind CSS when required.
+Contributing to enterprise software projects across artificial intelligence, insurance and business technology.
 
-### ValleSalud — Software Development Analyst
+- Develop and maintain backend services using Python, Django and REST APIs.
+- Work with asynchronous task processing, scheduled jobs, ETL workflows and Redis.
+- Implement API integrations and backend business logic.
+- Contribute to enterprise .NET applications and microservices.
+- Analyze and remediate security vulnerabilities identified by static analysis and dependency scanning tools.
+- Participate in authentication system modernization and token lifecycle improvements.
+- Work with Docker, Nginx, Portainer and containerized environments.
+- Support deployment validation, troubleshooting and application monitoring.
+- Contribute to frontend integrations using Next.js, React and TypeScript.
+- Collaborate in agile development workflows using Jira, Git and code reviews.
+
+**Recognition:** Team Player at Rootstack.
+
+### Red ValleSalud — Software Development Analyst
 
 `May 2023 – April 2026`
 
-- Built Python and Selenium bots for healthcare and administrative platforms.
-- Automated data processing, reporting and repetitive operational workflows.
-- Built Google Apps Script solutions for spreadsheet workflows, triggers, reports and service integrations.
-- Developed REST API integrations and Zoho Creator solutions using Deluge.
+Developed software solutions focused on healthcare operations, automation and business process optimization.
+
+- Built Python and Selenium automation solutions for healthcare platforms.
+- Developed REST API integrations and automated operational workflows.
+- Created Zoho Creator applications using Deluge.
+- Implemented Google Apps Script solutions for reporting and data processing.
+- Developed automated data extraction and document processing systems.
 - Managed Docker environments, Linux services and MySQL integrations.
 - Reduced manual operational workload by up to **70%** through automation.
 
-## Featured projects
+## 🚀 Selected Projects
 
-- **Bot-Citas:** Selenium automation for appointment scheduling platforms.
-- **SIRAS Automation:** Downloading, organizing and processing medical documents with Python and Selenium.
-- **Kava Project:** Monitoring and data visualization platform built with Flask and JavaScript.
-- **Google Workspace Automation:** Apps Script solutions for Sheets workflows, reporting, triggers and API integrations.
-- **Zoho Creator Solutions:** Business workflows, Deluge scripts and API integrations.
-- **RPA Egresos:** Desktop automation for administrative healthcare processes using Python and AutoHotkey.
+| Project | Description | Technologies |
+|---|---|---|
+| **Puebleando** | Collaborative travel journal and geographic progress tracking platform | Next.js, NestJS, MongoDB |
+| **Bot-Citas** | Browser automation for appointment scheduling platforms | Python, Selenium |
+| **SIRAS Automation** | Automated extraction and processing of healthcare documents | Python, Selenium |
+| **Kava Project** | Monitoring and data visualization platform | Flask, JavaScript |
+| **Google Workspace Automation** | Automated reports, triggers and business integrations | Google Apps Script |
+| **Zoho Creator Solutions** | Business applications and API-connected workflows | Zoho Creator, Deluge |
+| **RPA Egresos** | Desktop automation for healthcare administrative processes | Python, AutoHotkey |
 
-## GitHub activity
+## 📚 Currently Learning
+
+- Distributed Systems & Software Architecture
+- Kubernetes Fundamentals
+- Cloud-Native Application Development
+- Advanced Backend Engineering
+- Application Security & DevSecOps
+- English Communication
+
+## 🎓 Education
+
+**Software Development Technology**  
+Universidad Nacional Abierta y a Distancia — UNAD
+
+## 🌎 Languages
+
+- Spanish — Native
+- English — Currently improving
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img
-    width="49%"
-    src="./profile/stats.svg"
-    alt="Kevin Yepes GitHub stats"
-  />
-  <img
-    width="49%"
-    src="./profile/top-langs.svg"
-    alt="Kevin Yepes most used languages"
-  />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Most Used Languages" />
 </p>
 
+---
+
 <p align="center">
-  <i>Building software that saves time, reduces errors and creates real impact.</i>
+  <i>Building reliable software. Solving real problems. Never stop learning.</i>
 </p>
